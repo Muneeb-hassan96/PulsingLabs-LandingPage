@@ -1,5 +1,5 @@
 /* =====================================================================
-   PulsingLabs · Marketing site shared JS
+   Pulsinglabs · Marketing site shared JS
    Injects nav + footer, page-transition curtain, scroll reveals,
    3D tilt, animated counters, magnetic buttons, cursor glow,
    scroll progress, testimonials carousel, ROI calculator.
@@ -163,7 +163,7 @@
     // so a separate "Home" tab was redundant).
     { href: 'index.html',    label: 'Home', enabled: false },
     { href: 'features.html', label: 'Features', enabled: false, mega: {
-        blurb: 'Everything PulsingLabs does, from booking to understanding every number.',
+        blurb: 'Everything Pulsinglabs does, from booking to understanding every number.',
         items: [
           { href: 'features.html', icon: 'zap',   title: 'Book in minutes',     desc: 'Packages, labs & slots' },
           { href: 'features.html', icon: 'chart', title: 'Clinical zone charts', desc: 'See exactly where you stand' },
@@ -198,7 +198,7 @@
         blurb: 'Our mission: make your health make sense, for everyone.',
         items: [
           { href: 'about.html',    icon: 'compass', title: 'About us',           desc: 'Our mission & story' },
-          { href: 'features.html', icon: 'zap',     title: 'The PulsingLabs App', desc: 'Everything it does' },
+          { href: 'features.html', icon: 'zap',     title: 'The Pulsinglabs App', desc: 'Everything it does' },
           { href: 'business.html', icon: 'users',   title: 'For Business',       desc: 'Corporate wellness' },
           { href: 'pricing.html#faq', icon: 'chat', title: 'FAQ',                desc: 'Common questions' },
           { href: 'contact.html',  icon: 'mail',    title: 'Contact',            desc: 'Talk to us' }
@@ -234,7 +234,7 @@
       'nav.home': 'Home', 'nav.features': 'Features', 'nav.business': 'For Business',
       'nav.pricing': 'Pricing', 'nav.insights': 'Insights', 'nav.about': 'About', 'nav.contact': 'Contact',
       'cta.getStarted': 'Request a check-up', 'mega.viewAll': 'View all',
-      'mm.1.b': 'Everything PulsingLabs does, from booking to understanding every number.',
+      'mm.1.b': 'Everything Pulsinglabs does, from booking to understanding every number.',
       'mm.1.0t': 'Book in minutes', 'mm.1.0d': 'Packages, labs & slots', 'mm.1.1t': 'Clinical zone charts', 'mm.1.1d': 'See exactly where you stand', 'mm.1.2t': 'AI health assistant', 'mm.1.2d': 'Your results, explained', 'mm.1.3t': 'Trend tracking', 'mm.1.3d': 'Catch changes early', 'mm.1.4t': 'Import any report', 'mm.1.4d': 'OCR from any lab', 'mm.1.5t': 'Family profiles', 'mm.1.5d': 'One account, whole family',
       'mm.2.b': 'Preventive screening & wellness for your team, with privacy-first HR insight.',
       'mm.2.0t': 'Corporate wellness', 'mm.2.0d': 'HR dashboard & analytics', 'mm.2.1t': 'ROI calculator', 'mm.2.1d': 'Cost of absenteeism', 'mm.2.2t': 'Team pilot', 'mm.2.2d': 'Talk to us about your team', 'mm.2.3t': 'Book a demo', 'mm.2.3d': '15-minute walkthrough',
@@ -243,7 +243,7 @@
       'mm.4.b': 'Plain-English guides to understanding your lab results.',
       'mm.4.0t': 'All Insights', 'mm.4.0d': 'Guides & how-tos', 'mm.4.1t': 'Health Guides', 'mm.4.1d': 'Cholesterol, thyroid, vitamins', 'mm.4.2t': 'Newsletter', 'mm.4.2d': 'Updates & health tips',
       'mm.5.b': 'Our mission: make your health make sense, for everyone.',
-      'mm.5.0t': 'About us', 'mm.5.0d': 'Our mission & story', 'mm.5.1t': 'The PulsingLabs App', 'mm.5.1d': 'Everything it does', 'mm.5.2t': 'For Business', 'mm.5.2d': 'Corporate wellness', 'mm.5.3t': 'FAQ', 'mm.5.3d': 'Common questions', 'mm.5.4t': 'Contact', 'mm.5.4d': 'Talk to us',
+      'mm.5.0t': 'About us', 'mm.5.0d': 'Our mission & story', 'mm.5.1t': 'The Pulsinglabs App', 'mm.5.1d': 'Everything it does', 'mm.5.2t': 'For Business', 'mm.5.2d': 'Corporate wellness', 'mm.5.3t': 'FAQ', 'mm.5.3d': 'Common questions', 'mm.5.4t': 'Contact', 'mm.5.4d': 'Talk to us',
       'mm.6.b': 'Book a demo, ask about partnerships, or just say hello.',
       'mm.6.0t': 'Book a demo', 'mm.6.0d': '15-minute walkthrough', 'mm.6.1t': 'General & support', 'mm.6.1d': 'contact@pulsinglabs.com', 'mm.6.2t': 'Corporate sales', 'mm.6.2d': 'Demos & partnerships', 'mm.6.3t': 'Send a message', 'mm.6.3d': 'Use the contact form',
       'foot.product': 'Product', 'foot.business': 'Business', 'foot.company': 'Company',
@@ -294,7 +294,7 @@
       'bn.langSub': 'Ask it anything, in Urdu or English.',
       'prob.eyebrow': 'The problem',
       'prob.h2': 'Understanding your health shouldn\'t need a medical degree.',
-      'prob.lead': 'Most people leave the lab with a printout full of arrows and acronyms, and no idea what it means for them. PulsingLabs turns those numbers into clear, personal answers, and helps you act on them in time.',
+      'prob.lead': 'Most people leave the lab with a printout full of arrows and acronyms, and no idea what it means for them. Pulsinglabs turns those numbers into clear, personal answers, and helps you act on them in time.',
       'spA.eyebrow': 'Understand your results', 'spA.h2': 'See exactly where you stand.',
       'spA.lead': 'Every marker sits on a clinical zone chart (Normal, Borderline, or High), tuned to your age and sex, with a plain-English explanation underneath.',
       'spA.li1': 'Colour-coded healthy ranges, not raw numbers', 'spA.li2': 'AI explanations grounded in your own results', 'spA.li3': 'Trends across months and years, at a glance',
@@ -320,7 +320,7 @@
       'how.s2h': 'Pick a time', 'how.s2p': 'Choose a date and time for your home visit and pay in the app. Our partner lab collects and tests your sample.',
       'how.s3h': 'Get results + insights', 'how.s3p': 'Results arrive in-app with charts, trends, and AI explanations you understand.',
       'why.eyebrow': 'Why it matters', 'why.h2': 'Most chronic illness is caught far too late.',
-      'why.lead': 'Diabetes, high cholesterol and thyroid disorders develop silently for years. Early screening changes the outcome. PulsingLabs makes it effortless.',
+      'why.lead': 'Diabetes, high cholesterol and thyroid disorders develop silently for years. Early screening changes the outcome. Pulsinglabs makes it effortless.',
       'why.s1': 'adults live with a chronic condition, many undiagnosed*', 'why.s2': 'of early-stage conditions are manageable when caught in time*',
       'why.s3': 'tests in our Premium check-up', 'why.s4': 'organ systems scored in real time',
       'fb.eyebrow': 'For Business', 'fb.h2': 'Healthier teams, lower absenteeism.',
@@ -334,14 +334,14 @@
       'test.q1': '"I finally understand my blood reports. The app tells me what\'s normal and what isn\'t, and I can track my parents\' results too."',
       'test.q2': '"Home collection plus instant explanations is a game-changer. I gave a sample at home and understood every number the same day."',
       'test.q3': '"As an HR lead, the aggregate dashboard helped us spot trends early, without ever seeing anyone\'s private results."',
-      'scene.eyebrow': 'Why PulsingLabs', 'scene.h2': 'Clarity for the people you love.',
+      'scene.eyebrow': 'Why Pulsinglabs', 'scene.h2': 'Clarity for the people you love.',
       'scene.p': 'From your own numbers to your whole family\'s, every result explained, tracked, and within reach.',
       'pg.feat.eyebrow': 'Features', 'pg.feat.h1': 'Everything you need to<br><span class="grad-text">own your health</span>', 'pg.feat.lead': 'From the first booking to understanding every number, and doing it for your whole family.',
       'pg.faq.eyebrow': 'Help centre', 'pg.faq.h1': 'Frequently <span class="grad-text">asked</span>', 'pg.faq.lead': 'Everything about booking, results, privacy and team check-ups for companies. Can\'t find it? <a href="/contact" style="color:var(--teal-l);font-weight:700;">Get in touch.</a>',
       'pg.biz.eyebrow': 'For Business', 'pg.biz.h1': 'Healthier teams,<br><span class="grad-text">lower absenteeism</span>', 'pg.biz.lead': 'Give employees preventive screening and wellness, with an HR dashboard that turns it into insight, without ever exposing individual medical data.',
       'pg.ins.eyebrow': 'Insights', 'pg.ins.h1': 'Learn about<br><span class="grad-text">your health</span>', 'pg.ins.lead': 'Plain-English guides to understanding your lab results and staying ahead of chronic illness.',
       'pg.price.eyebrow': 'Pricing', 'pg.price.h1': 'Simple, <span class="grad-text">transparent</span> pricing', 'pg.price.lead': 'Two test packages - pick the depth you want. Pay once per package, no subscription, and a phlebotomist collects your sample at home.',
-      'pg.about.eyebrow': 'Our mission', 'pg.about.h1': 'Make your health<br><span class="grad-text">make sense</span>', 'pg.about.lead': 'Lab reports shouldn\'t need a medical degree to read. PulsingLabs turns confusing numbers into clear, personal understanding, for everyone.',
+      'pg.about.eyebrow': 'Our mission', 'pg.about.h1': 'Make your health<br><span class="grad-text">make sense</span>', 'pg.about.lead': 'Lab reports shouldn\'t need a medical degree to read. Pulsinglabs turns confusing numbers into clear, personal understanding, for everyone.',
       'pg.priv.eyebrow': 'Legal', 'pg.priv.h1': 'Privacy <span class="grad-text">Policy</span>', 'pg.priv.lead': 'Your health data is sensitive. Here\'s exactly how we handle it.',
       'pg.contact.eyebrow': 'Get in touch', 'pg.contact.h1': 'Let\'s <span class="grad-text">talk</span>', 'pg.contact.lead': 'Ask for a home check-up in Karachi, talk to us about a team pilot, or just say hello. We usually reply within one business day.',
       'feat.s1.eye': 'Book in minutes', 'feat.s1.h2': 'From "I should get tested" to booked, in two minutes.', 'feat.s1.lead': 'Pick a package, choose a time for your home visit and pay in the app. No queues, no phone calls, no trip to a lab.',
@@ -375,7 +375,7 @@
       'biz.gs.s1h': 'Register your company', 'biz.gs.s1p': 'Create your company account. Our team approves it before you invite employees.', 'biz.gs.s2h': 'Invite your team', 'biz.gs.s2p': 'Send invites or upload a CSV. Employees join with their own private accounts.', 'biz.gs.s3h': 'See wellness insights', 'biz.gs.s3p': 'Track aggregate trends and proactive alerts, individual results stay private.',
       'biz.t.eye': 'From a pilot', 'biz.t.h2': '"The aggregate dashboard helped us spot trends early and plan screening drives, without ever seeing anyone\'s private results."', 'biz.t.who': 'HR Lead, Pilot company (Islamabad)',
       'biz.cta.h': 'Invest in your team\'s health', 'biz.cta.p': 'Talk to us about a team pilot, or book a short demo to see the HR dashboard.', 'biz.cta.b1': 'Register your company', 'biz.cta.b2': 'Book a demo',
-      'ab.story.eye': 'The story', 'ab.story.h2': 'Built for people who were handed a report and left to guess.', 'ab.story.lead': 'Too many people walk out of a lab with a printout full of acronyms and arrows, and no idea what it means for them. They Google in a panic, or do nothing until it\'s serious.', 'ab.story.p2': 'PulsingLabs closes that gap: book in minutes, get every result explained in plain English (or chat with the AI in Urdu), see exactly where you stand against age- and sex-aware ranges, and track how you trend over time, for you and your whole family.',
+      'ab.story.eye': 'The story', 'ab.story.h2': 'Built for people who were handed a report and left to guess.', 'ab.story.lead': 'Too many people walk out of a lab with a printout full of acronyms and arrows, and no idea what it means for them. They Google in a panic, or do nothing until it\'s serious.', 'ab.story.p2': 'Pulsinglabs closes that gap: book in minutes, get every result explained in plain English (or chat with the AI in Urdu), see exactly where you stand against age- and sex-aware ranges, and track how you trend over time, for you and your whole family.',
       'ab.val.eye': 'What we stand for', 'ab.val.h2': 'Our principles',
       'ab.v1h': 'Clinically grounded', 'ab.v1p': 'Reference ranges follow evidence-based guidelines (ADA, AASLD, WHO, NICE and more), tuned to age, sex and pregnancy, verified by a cross-engine test suite.',
       'ab.v2h': 'Privacy by default', 'ab.v2p': 'Your results are yours. Encrypted in transit, never sold, and for companies only ever shown as anonymised aggregates.',
@@ -395,10 +395,10 @@
       'ins.a5h': 'Preparing for a fasting blood test', 'ins.a5p': 'What "fasting" really means, how long, and what you can still do beforehand.',
       'ins.a6h': 'Health checks by age', 'ins.a6p': 'Which screenings make sense in your 20s, 30s, 40s and beyond, for the whole family.',
       'ins.nl.eye': 'Stay in the loop', 'ins.nl.h2': 'Get launch updates & health tips', 'ins.nl.p': 'Occasional emails about new features and understanding your health. No spam.', 'ins.nl.btn': 'Subscribe', 'ins.nl.ok': 'Thanks, you are on the list!', 'ins.nl.err': 'Could not subscribe right now. Please try again later.',
-      'fq.s1.eye': 'Using PulsingLabs', 'fq.s2.eye': 'Results & AI', 'fq.s3.eye': 'Privacy & billing',
+      'fq.s1.eye': 'Using Pulsinglabs', 'fq.s2.eye': 'Results & AI', 'fq.s3.eye': 'Privacy & billing',
       'fq.u1q': 'How do I book a test?', 'fq.u1a': 'Pick a package, add your address, choose a time, then pay in the app. A phlebotomist comes to you. The whole flow takes a couple of minutes.',
       'fq.u2q': 'Do you offer home sample collection?', 'fq.u2a': 'Yes, every booking is a home visit: a phlebotomist from our partner lab comes to your home at your chosen time, and your results appear in the app.',
-      'fq.u3q': 'Can I import results from another lab?', 'fq.u3a': 'Not yet. The app shows results from tests booked through PulsingLabs, so every value is read against the same age- and sex-aware ranges.',
+      'fq.u3q': 'Can I import results from another lab?', 'fq.u3a': 'Not yet. The app shows results from tests booked through Pulsinglabs, so every value is read against the same age- and sex-aware ranges.',
       'fq.u4q': 'Can I manage my family\'s health too?', 'fq.u4a': 'Yes. Add profiles for parents, kids and your spouse, each with age- and sex-aware reference ranges, all from one account.',
       'fq.u5q': 'Is the app available in Urdu?', 'fq.u5a': 'The app itself is in English, but the AI health assistant can chat with you in Urdu if you prefer.',
       'fq.r1q': 'How are my results explained?', 'fq.r1a': 'Each marker is plotted on a clinical zone chart (Normal / Borderline / High) tuned to your age and sex, with a plain-English explanation. The AI assistant can answer follow-up questions in everyday language.',
@@ -451,7 +451,7 @@
 
     var html =
       '<header class="nav" id="siteNav"><div class="wrap nav-inner">' +
-        '<a href="index.html" class="logo"><span class="dot">' + LOGO_SVG + '</span>PulsingLabs</a>' +
+        '<a href="index.html" class="logo"><span class="dot">' + LOGO_SVG + '</span>Pulsinglabs</a>' +
         '<nav class="nav-links" id="navLinks">' + links +
           // Drawer-only extra (hidden on desktop): primary CTA, since the
           // header version is hidden on small screens.
@@ -528,8 +528,8 @@
           '</div>' +
         '</div>' +
         '<div class="foot-bottom mf-bottom">' +
-          '<span class="mf-logo">' + LOGO_SVG + ' PulsingLabs</span>' +
-          '<span>© <span id="yr"></span> Pulsing Labs (trading as PulsingLabs) · <a href="privacy.html" data-i18n="foot.privacy">Privacy</a> · <a href="terms.html">Terms</a> · <a href="refunds.html">Refunds</a> · <a href="delete-account.html">Delete account</a> · <a href="faq.html">FAQ</a></span>' +
+          '<span class="mf-logo">' + LOGO_SVG + ' Pulsinglabs</span>' +
+          '<span>© <span id="yr"></span> Pulsing Labs (trading as Pulsinglabs) · <a href="privacy.html" data-i18n="foot.privacy">Privacy</a> · <a href="terms.html">Terms</a> · <a href="refunds.html">Refunds</a> · <a href="delete-account.html">Delete account</a> · <a href="faq.html">FAQ</a></span>' +
         '</div>' +
       '</div></footer>';
 
@@ -607,7 +607,7 @@
     if (!CURTAIN_ENABLED) return;
     curtain = document.createElement('div');
     curtain.className = 'page-curtain';
-    curtain.innerHTML = '<div class="pc-logo">' + LOGO_SVG + ' PulsingLabs</div>';
+    curtain.innerHTML = '<div class="pc-logo">' + LOGO_SVG + ' Pulsinglabs</div>';
     document.body.appendChild(curtain);
   }
 
@@ -2139,7 +2139,7 @@
     if (!hosts.length) return;
     var still = reducedMotion();
     Array.prototype.forEach.call(hosts, function (host) {
-      var wrap = rcEl('div', { 'class': 'rc-wrap', role: 'group', 'aria-label': 'Example PulsingLabs result. Choose a colour to see how each kind of result reads.' }, host);
+      var wrap = rcEl('div', { 'class': 'rc-wrap', role: 'group', 'aria-label': 'Example Pulsinglabs result. Choose a colour to see how each kind of result reads.' }, host);
       var back = rcEl('div', { 'class': 'rc-card rc-back rc-static', 'aria-hidden': 'true' }, wrap);
       var card = rcEl('div', { 'class': 'rc-card rc-live' + (still ? ' rc-static' : '') }, wrap);
       var cur = 'hct', played = false;

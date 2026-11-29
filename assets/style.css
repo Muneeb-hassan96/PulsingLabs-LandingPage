@@ -1,5 +1,5 @@
 /* =====================================================================
-   PulsingLabs · Marketing site design system
+   Pulsinglabs · Marketing site design system
    Shared by every page. Modern, motion-rich, teal-branded.
    ===================================================================== */
 
@@ -288,7 +288,7 @@ html.theme-dark section:not(.s-dark) .split.boxed .split-copy .split-list li::be
 .nav-links { display: flex; align-items: center; gap: 14px; }
 .nav-links a {
   position: relative; font-size: 16px; color: rgb(var(--pg-fg));
-  /* Same typeface as the PulsingLabs wordmark (owner request) — Quicksand,
+  /* Same typeface as the Pulsinglabs wordmark (owner request) — Quicksand,
      regular weight, not the old bold. Applies on desktop + mobile drawer. */
   font-family: 'Quicksand', 'General Sans', sans-serif; font-weight: 400; letter-spacing: -.01em;
   padding: 8px 14px; border-radius: 100px; transition: color var(--theme-ms) var(--ease), background .2s;
