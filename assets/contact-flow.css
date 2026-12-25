@@ -1,0 +1,34 @@
+/* Contact page: three questions beside a helix */
+.cf{--edge:rgba(20,51,46,.3);--err:#B3261E;position:relative;background:#fff;color:#14332E;padding:0;overflow:hidden}
+.cf .wrap{min-height:min(100svh,840px);display:grid;grid-template-columns:minmax(0,1.75fr) minmax(0,1fr);align-items:center;padding-top:110px;padding-bottom:50px;gap:40px}
+.cf canvas{position:absolute;right:max(24px,calc(50% - 590px));top:0;width:min(37vw,470px);height:100%;display:block}
+#cfFlow{position:relative;z-index:1;min-height:360px;display:flex;flex-direction:column;justify-content:flex-start}
+.cf h1{font-size:18px;font-weight:700;letter-spacing:0;line-height:1.4;color:#00796B;margin:0 0 14px}
+.cf h2{font-size:clamp(34px,4.6vw,62px);line-height:1.05;letter-spacing:-.03em;color:#14332E;margin:0;text-wrap:balance;outline:none}
+.cf .hint{margin:14px 0 0;font-size:18px;color:#3d5650;text-wrap:balance}
+.cf .opts{display:flex;flex-wrap:wrap;gap:12px;margin-top:30px}
+.cf .opt{border:1.5px solid var(--edge);background:#fff;color:#14332E;border-radius:16px;padding:15px 22px;font-family:inherit;font-size:17px;font-weight:700;line-height:1.4;text-align:left;cursor:pointer;transition:transform .25s var(--ease),border-color .2s,background .2s}
+.cf .opt small{display:block;font-weight:400;font-size:15px;color:#3d5650}.cf .opt:hover{transform:translateY(-3px);border-color:#00897B}.cf .opt.on{background:#00BFA5;border-color:#00BFA5}.cf .opt.on small{color:#14332E}
+.cf .entry{margin-top:28px;max-width:560px}.cf .entry input{width:100%;background:none;border:0;border-bottom:2px solid var(--edge);border-radius:0;padding:10px 0 12px;font-family:inherit;font-size:clamp(21px,2.4vw,32px);font-weight:700;color:#14332E;outline:none;box-shadow:none}
+.cf .entry input:focus{border-color:#00897B}.cf .entry input::placeholder{color:#14332E;opacity:.5;font-weight:400}
+.cf .say{min-height:26px;margin-top:10px;font-size:16px}.cf .say.bad{color:var(--err);font-weight:700}
+.cf .cfnav{display:flex;align-items:center;gap:22px;margin-top:18px;min-height:52px}
+.cf .go{background:#00BFA5;color:#06231f;border:0;border-radius:99px;padding:15px 32px;font-family:inherit;font-weight:700;font-size:17px;cursor:pointer}
+.cf .back{background:none;border:0;color:#14332E;cursor:pointer;min-height:44px;font-family:inherit;font-size:16px;text-decoration:underline;text-underline-offset:4px}.cf .count{font-size:15px;color:#3d5650}
+.cf .tick{width:clamp(84px,8vw,112px);margin-bottom:18px}.cf .tick svg{display:block;width:100%;overflow:visible}
+.cf .tc{fill:#1FA855;transform-origin:50px 50px;animation:tc .6s cubic-bezier(.3,1.6,.5,1) backwards}.cf .tr{fill:none;stroke:#1FA855;stroke-width:5;opacity:0;transform-origin:50px 50px;animation:tr .9s .35s ease-out}.cf .tp{fill:none;stroke:#fff;stroke-width:9;stroke-linecap:round;stroke-linejoin:round;stroke-dasharray:1;animation:tp .45s .4s ease-out backwards}
+.cf .shake{animation:sh .35s}
+@keyframes sh{25%{transform:translateX(-7px)}60%{transform:translateX(6px)}85%{transform:translateX(-3px)}}
+@keyframes tc{from{transform:scale(0)}}
+@keyframes tr{from{opacity:.9;transform:scale(1)}to{opacity:0;transform:scale(1.6)}}
+@keyframes tp{from{stroke-dashoffset:1}to{stroke-dashoffset:0}}
+.cfways{padding:72px 0}.cfways h2{font-size:clamp(28px,3.4vw,42px);margin:0 0 26px}
+.cfways ul{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:1fr 1.15fr 1.7fr;gap:16px}
+.cfways li>*{display:flex;gap:16px;align-items:center;height:100%;padding:22px;color:var(--ink-dark)}.cfways strong{display:block}.cfways li span span{color:#4d5c69;font-size:15px;overflow-wrap:anywhere}.cfways .ficon{margin:0;flex:none}
+.cfcta{padding:30px 0 96px}
+@media(max-width:860px){.cf .wrap{display:flex;flex-direction:column;align-items:stretch;min-height:0;padding-top:84px;padding-bottom:44px;gap:20px}.cf canvas{position:static;order:-1;width:calc(100% + 48px);margin:0 -24px;height:140px}#cfFlow{min-height:370px;justify-content:flex-start}.cf h1{font-size:16px;margin-bottom:8px}.cf .opts{gap:10px;margin-top:20px}.cf .opt{padding:13px 18px;font-size:16px}.cfways{padding:52px 0}.cfways ul{grid-template-columns:1fr}.cfcta{padding:10px 0 72px}}
+@media(max-width:520px){.cf .opts:has(small){flex-direction:column}}
+@media(max-width:1100px){.nav-links:not(.open){box-shadow:none!important}} /* the closed phone menu left a grey edge on a white page */
+@media(prefers-reduced-motion:reduce){.cf *{animation-duration:.01ms!important;transition-duration:.01ms!important}}
+.cf .go:disabled{opacity:.6;cursor:default}.cf .cfhp{position:absolute;left:-9999px;width:1px;height:1px;overflow:hidden}
+.cf .opt:focus-visible,.cf .go:focus-visible,.cf .back:focus-visible{outline:3px solid #00897B;outline-offset:3px}

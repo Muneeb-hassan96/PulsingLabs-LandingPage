@@ -23,94 +23,40 @@
   <link rel="preload" href="assets/fonts/general-sans-700.woff2" as="font" type="font/woff2" crossorigin />
   <link rel="preload" href="assets/fonts/general-sans-400.woff2" as="font" type="font/woff2" crossorigin />
   <link rel="stylesheet" href="assets/style.css?v=177" />
+  <link rel="stylesheet" href="assets/contact-flow.css?v=1" />
   <link rel="icon" type="image/png" href="assets/img/favicon.png" />
   <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://pulsinglabs.com/"},{"@type":"ListItem","position":2,"name":"Contact","item":"https://pulsinglabs.com/contact"}]}]}</script>
 </head>
 <body>
   <div id="site-header"></div>
 
-  <!-- ============ PAGE HERO (dark futuristic) ============ -->
-  <section class="page-hero s-dark" style="padding-bottom:70px;">
-    <img class="ph-photo" src="assets/img/team2new.webp" alt="" aria-hidden="true" loading="eager" fetchpriority="high" decoding="async" />
-    <div class="wrap page-enter">
-      <nav class="crumbs" aria-label="Breadcrumb"><a href="/">Home</a> › <span aria-current="page">Contact</span></nav>
-      <span class="eyebrow" data-i18n="pg.contact.eyebrow">Get in touch</span>
-      <h1 data-i18n-html="pg.contact.h1">Let's <span class="grad-text">talk</span></h1>
-      <p class="lead" data-i18n="pg.contact.lead">Ask for a home check-up in Karachi, talk to us about a team pilot, or just say hello. We usually reply within one business day.</p>
+  <!-- ============ THREE QUESTIONS + HELIX (assets/contact-flow.js) ============ -->
+  <section class="cf" id="enquiry">
+    <div class="wrap">
+      <div>
+        <h1>Contact Pulsinglabs</h1>
+        <div id="cfFlow"><noscript><p class="hint">Call +92 333 5556534 or email contact@pulsinglabs.com and we will help you.</p></noscript></div>
+        <!-- Honeypot: hidden from humans; bots that fill it are silently dropped server-side. -->
+        <div class="cfhp" aria-hidden="true"><label>Leave this field empty<input id="cfHp" type="text" name="website" tabindex="-1" autocomplete="off" /></label></div>
+      </div>
+      <canvas id="cfHelix" aria-hidden="true"></canvas>
     </div>
   </section>
 
-  <!-- ============ CONTACT GRID (cream) ============ -->
-  <section class="s-cream">
-    <div class="wrap ct-grid">
-      <div class="reveal-l">
-        <span class="eyebrow" data-i18n="ct.ch.eye">Reach us directly</span>
-        <h2 style="font-size:clamp(26px,3.4vw,38px);" data-i18n="ct.ch.h2">Channels</h2>
-        <div style="display:grid;gap:16px;margin-top:24px;">
-          <a class="card" href="mailto:contact@pulsinglabs.com" style="display:flex;gap:16px;align-items:center;padding:22px;">
-            <span class="ficon" style="margin:0;" data-icon="mail"></span>
-            <span><strong style="display:block;color:var(--ink-dark);" data-i18n="ct.ch1t">General &amp; support</strong><span style="color:var(--muted);font-size:14px;">contact@pulsinglabs.com</span></span>
-          </a>
-          <a class="card" href="mailto:contact@pulsinglabs.com" style="display:flex;gap:16px;align-items:center;padding:22px;">
-            <span class="ficon" style="margin:0;" data-icon="briefcase"></span>
-            <span><strong style="display:block;color:var(--ink-dark);" data-i18n="ct.ch2t">Corporate sales &amp; demos</strong><span style="color:var(--muted);font-size:14px;">contact@pulsinglabs.com</span></span>
-          </a>
-          <a class="card" href="mailto:contact@pulsinglabs.com" style="display:flex;gap:16px;align-items:center;padding:22px;">
-            <span class="ficon" style="margin:0;" data-icon="lab"></span>
-            <span><strong style="display:block;color:var(--ink-dark);" data-i18n="ct.ch3t">Labs &amp; clinic partnerships</strong><span style="color:var(--muted);font-size:14px;">contact@pulsinglabs.com</span></span>
-          </a>
-          <a class="card" data-biz-wrap="phone" style="display:flex;gap:16px;align-items:center;padding:22px;">
-            <span class="ficon" style="margin:0;" data-icon="phone"></span>
-            <span><strong style="display:block;color:var(--ink-dark);">Phone</strong><span style="color:var(--muted);font-size:14px;" data-biz="phone"></span></span>
-          </a>
-          <div class="card" data-biz-wrap="address" style="display:flex;gap:16px;align-items:center;padding:22px;">
-            <span class="ficon" style="margin:0;" data-icon="pin"></span>
-            <span><strong style="display:block;color:var(--ink-dark);">Address</strong><span style="color:var(--muted);font-size:14px;" data-biz="address"></span></span>
-          </div>
-        </div>
-        <p style="margin-top:22px;color:var(--muted);font-size:14px;" data-i18n="ct.madeIn">Made with care in Pakistan</p>
-      </div>
-
-      <div class="reveal-r">
-        <div class="form-card" id="enquiry" style="margin:0;scroll-margin-top:96px;">
-          <h3 style="font-size:24px;margin-bottom:6px;" data-i18n="ct.form.h">Send us a message</h3>
-          <p style="color:var(--muted);font-size:14px;margin-bottom:22px;" data-i18n="ct.form.sub">Want a home check-up? Leave your details and we will get back to you to arrange it. Companies and labs, tell us what you need.</p>
-          <form data-lead>
-            <!-- Honeypot: hidden from humans; bots that fill it are silently dropped server-side. -->
-            <div aria-hidden="true" style="position:absolute;left:-9999px;top:auto;width:1px;height:1px;overflow:hidden;">
-              <label>Leave this field empty<input type="text" name="website" tabindex="-1" autocomplete="off" /></label>
-            </div>
-            <div class="form-row">
-              <div class="field"><label for="cn" data-i18n="ct.lbl.name">Full name</label><input id="cn" name="name" type="text" placeholder="Your name" data-i18n-ph="ct.ph.name" autocomplete="name" maxlength="120" required /></div>
-              <div class="field"><label for="cp" data-i18n="ct.lbl.phone">Phone</label><input id="cp" name="phone" type="tel" placeholder="03XX XXXXXXX" autocomplete="tel" inputmode="tel" maxlength="20" pattern="\+?[\d\s()\-]{10,20}" title="A Pakistani mobile or landline, e.g. 0300 1234567" required /></div>
-            </div>
-            <div class="form-row">
-              <div class="field"><label for="ce" data-i18n="ct.lbl.email">Email (optional)</label><input id="ce" name="email" type="email" placeholder="you@email.com" autocomplete="email" maxlength="200" /></div>
-              <div class="field"><label for="cc" data-i18n="ct.lbl.company">Company (optional)</label><input id="cc" name="company" type="text" placeholder="Company name" data-i18n-ph="ct.ph.company" autocomplete="organization" maxlength="160" /></div>
-            </div>
-            <div class="field">
-              <label for="ct" data-i18n="ct.lbl.interest">What can we help with?</label>
-              <select id="ct" name="interest">
-                <option data-topic="checkup" data-i18n="ct.opt1">Book appointment</option>
-                <option data-topic="company" data-i18n="ct.opt2">For my company</option>
-                <option data-topic="lab" data-i18n="ct.opt3">Lab or clinic partnership</option>
-                <option data-topic="other" data-i18n="ct.opt4">Something else</option>
-              </select>
-            </div>
-            <!-- Shown only for "Book appointment" (bindLeadForm). Approximate: we call to confirm the time. -->
-            <div class="field" id="cdWrap"><label for="cd" data-i18n="ct.lbl.date">Preferred date (approx.)</label><input id="cd" name="preferredDate" type="date" /></div>
-            <div class="field"><label for="cm" data-i18n="ct.lbl.msg">Message (optional)</label><textarea id="cm" name="message" placeholder="For a check-up: your area in Karachi and a good time to call." data-i18n-ph="ct.ph.msg" maxlength="4000"></textarea></div>
-            <button type="submit" class="btn btn-primary" style="width:100%;" data-magnetic data-i18n-html="ct.form.btn">Send message <span class="arrow" aria-hidden="true"></span></button>
-            <div class="ok-msg" data-i18n="ct.form.ok">Thanks, your message is on its way! We'll be in touch shortly.</div>
-            <div class="err-msg" data-i18n="ct.form.err">Something went wrong. Please email contact@pulsinglabs.com.</div>
-          </form>
-        </div>
-      </div>
+  <!-- ============ DIRECT CONTACT ============ -->
+  <section class="s-cream cfways">
+    <div class="wrap">
+      <h2>Rather talk to a person?</h2>
+      <ul>
+        <li><a class="card" data-biz-wrap="phone" href="tel:+923335556534"><span class="ficon" data-icon="phone"></span><span><strong>Call us</strong><span data-biz="phone"></span></span></a></li>
+        <li><a class="card" href="mailto:contact@pulsinglabs.com"><span class="ficon" data-icon="mail"></span><span><strong>Email us</strong><span>contact@pulsinglabs.com</span></span></a></li>
+        <li><div class="card" data-biz-wrap="address"><span class="ficon" data-icon="pin"></span><span><strong>Our office</strong><span data-biz="address"></span></span></div></li>
+      </ul>
     </div>
   </section>
 
   <!-- ============ CTA ============ -->
-  <section>
+  <section class="cfcta">
     <div class="wrap">
       <div class="cta-band reveal-zoom">
         <h2 data-i18n="ct.cta.h">Want to compare the check-ups first?</h2>
@@ -121,6 +67,7 @@
   </section>
 
   <div id="site-footer"><nav aria-label="Site pages"><p><a href="/">Home</a> · <a href="/pricing">Pricing</a> · <a href="/faq">FAQ</a> · <a href="/features">Features</a> · <a href="/business">For business</a> · <a href="/about">About</a> · <a href="/contact">Contact</a> · <a href="/refunds#service-policy">Service policy</a> · <a href="/refunds">Refund policy</a> · <a href="/privacy">Privacy policy</a> · <a href="/terms">Terms</a></p><p>Pulsinglabs · Blood tests at home in Karachi · <a href="mailto:contact@pulsinglabs.com">contact@pulsinglabs.com</a></p></nav></div>
+  <script src="assets/contact-flow.js?v=1"></script>
   <script src="assets/app.js?v=146"></script>
 </body>
 </html>
